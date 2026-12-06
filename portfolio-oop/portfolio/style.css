@@ -1,0 +1,138 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #18263b;
+    line-height: 1.8;
+}
+
+header {
+    background-color: #18263b;
+    color: white;
+}
+
+nav {
+    max-width: 1000px;
+    margin: auto;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #a8c8ed;
+}
+
+.hero {
+    text-align: center;
+    background-color: #e8eff7;
+    padding: 70px 20px;
+}
+
+.profile {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #d3e0ef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #52647c;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+main section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+main h2 {
+    margin-bottom: 16px;
+    border-bottom: 2px solid #e8eff7;
+    padding-bottom: 10px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background-color: #e8eff7;
+    padding: 8px 20px;
+    border-radius: 8px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    border: 1px solid #dbe5f1;
+    border-radius: 10px;
+    padding: 24px;
+    transition: 0.2s;
+}
+
+.project:hover {
+    background-color: #f0f5fa;
+    transform: translateY(-4px);
+}
+
+.project p {
+    color: #52647c;
+    margin-top: 8px;
+}
+
+footer {
+    background-color: #18263b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
